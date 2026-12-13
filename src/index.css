@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary clinical blue: buttons, links, key icons, active language pill */
+  --color-brand: #005eb8;
+  --color-brand-dark: #004990;
+
+  /* Deep trust navy: top bar, headings, footer base */
+  --color-navy: #0b2545;
+
+  /* Healing teal: Maternal & Child / Community Health accents and eyebrows.
+     `teal-text` is a slightly deeper teal used for small text so it passes WCAG AA (4.5:1). */
+  --color-teal: #0d9488;
+  --color-teal-text: #0f766e;
+
+  /* Surfaces */
+  --color-surface: #f4f8fc;
+  --color-tint: #e8f2fc;
+  --color-line: #dce6f2;
+
+  /* Text */
+  --color-body: #1e293b;
+  --color-muted: #475569;
+
+  /* Emergency red: only the 24/7 Emergency button and Emergency cards */
+  --color-emergency: #dc2626;
+  --color-emergency-dark: #b91c1c;
+  --color-emergency-tint: #fef2f2;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Noto Sans", "Noto Sans Ethiopic",
+    "Nyala", Roboto, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Keep anchored sections clear of the sticky navbar. */
+[id] {
+  scroll-margin-top: 6.5rem;
+}
+
+/* Desktop header has a second row for the links, so it is taller. */
+@media (min-width: 80rem) {
+  [id] {
+    scroll-margin-top: 9.5rem;
+  }
+}
+
+body {
+  margin: 0;
+  color: var(--color-body);
+  background: #ffffff;
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* White focus ring on navy areas so it stays visible. */
+.on-navy :focus-visible {
+  outline-color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
