@@ -12,6 +12,7 @@ export const DEFAULT_LANGUAGE = 'en'
 
 export const translations = {
   en: {
+    skipToMain: 'Skip to main content',
     topBar: {
       location: 'Holeta, Oromia, Ethiopia (A4 Road)',
       emergencyLabel: 'Emergency:',
@@ -81,6 +82,20 @@ export const translations = {
         wheelchair: 'Wheelchair Accessible Entrance',
         bureau: 'Oromia Regional Health Bureau Facility',
       },
+      missionVision: [
+        {
+          title: 'Our Mission',
+          text: 'Provide safe, respectful, and affordable primary hospital care to every resident of Holeta and West Shewa.',
+        },
+        {
+          title: 'Our Vision',
+          text: 'A healthy community where mothers, children, and families have timely access to reliable medical care close to home.',
+        },
+        {
+          title: 'Catchment & Referrals',
+          text: 'Receiving walk-in patients and referrals from Holeta Town, Sadamo, and neighboring West Shewa health centers.',
+        },
+      ],
     },
 
     departments: {
@@ -207,6 +222,89 @@ export const translations = {
       accessValue: 'Wheelchair-accessible entrance',
       landmarkLabel: 'Finding us',
       landmarkValue: 'Directly accessible off the main A4 road heading through Holeta.',
+      copyCode: 'Copy Plus Code',
+      copied: 'Copied',
+    },
+
+    emergencyGuide: {
+      label: 'Emergency Triage Guide',
+      heading: 'When to Come to Emergency (24/7)',
+      intro:
+        'Come straight to the Emergency Unit at any hour—day or night—if you or a family member has any of these warning signs.',
+      arrivalNote:
+        'Emergency patients are assessed and stabilized first, before registration paperwork or payment.',
+      groups: {
+        urgent: {
+          title: 'Adults & Trauma',
+          items: [
+            'Road traffic injuries, falls, fractures, or heavy bleeding',
+            'Sudden chest pain, severe shortness of breath, or fainting',
+            'Severe abdominal pain, high fever with stiff neck, or sudden weakness',
+            'Poisoning, animal bites, or severe burns',
+          ],
+        },
+        maternalChild: {
+          title: 'Mothers & Newborns',
+          items: [
+            'Active labor, water breaking, or vaginal bleeding during pregnancy',
+            'Severe headache, blurred vision, or swelling in late pregnancy',
+            'Newborn or infant not feeding, difficulty breathing, or convulsions',
+            'High fever in an infant under 3 months old',
+          ],
+        },
+      },
+    },
+
+    faq: {
+      label: 'Common Questions',
+      heading: 'Frequently Asked Questions',
+      intro: 'Practical answers for patients and families visiting Holeta Hospital.',
+      items: [
+        {
+          q: 'Do I need a referral slip from a health center before coming?',
+          a: 'For emergency care, no referral is needed—come straight to the Emergency Unit. For non-emergency outpatient or CBHI-covered visits, a referral slip from your local health center is normally required.',
+        },
+        {
+          q: 'Are maternal delivery and immunization services covered?',
+          a: 'Under Ethiopian Ministry of Health policy, antenatal care, safe delivery, postnatal care, and childhood immunizations are exempted services. Confirm specific local requirements at the registration or CBHI desk.',
+        },
+        {
+          q: 'What should an expectant mother bring for delivery?',
+          a: 'Bring your ANC follow-up card, Kebele ID, CBHI card (if a member), clean clothes and blankets for mother and baby, and basic personal hygiene items.',
+        },
+        {
+          q: 'How do I request a birth notification or medical certificate?',
+          a: 'Ask at the registration or medical records desk after your delivery or consultation. Bring your Kebele ID and discharge or clinic card.',
+        },
+      ],
+    },
+
+    patientRights: {
+      label: 'Patient Charter',
+      heading: 'Patient Rights, Responsibilities & Feedback',
+      intro:
+        'As a public government hospital, we follow the Ethiopian Hospital Services Transformation standards for respectful care.',
+      rightsTitle: 'Your Rights as a Patient',
+      rights: [
+        'Receive respectful, dignified care without discrimination.',
+        'Have your condition, tests, and treatment explained clearly in a language you understand.',
+        'Privacy during examinations and confidentiality of your medical records.',
+        'Emergency stabilization before administrative or payment procedures.',
+      ],
+      respTitle: 'Your Responsibilities',
+      responsibilities: [
+        'Provide accurate health history and current medications to your clinician.',
+        'Treat hospital staff, fellow patients, and facilities with respect.',
+        'Follow prescribed treatment plans and bring your Kebele ID / CBHI card on follow-up visits.',
+      ],
+      feedbackTitle: 'Compliments & Complaints Desk',
+      feedbackText:
+        'If you have feedback, a concern about your care, or a suggestion, please speak with the Hospital Liaison / Feedback Officer at the main administration block or call our main line.',
+    },
+
+    mobileBar: {
+      call: 'Call 24/7',
+      directions: 'Directions',
     },
 
     footer: {
@@ -223,6 +321,7 @@ export const translations = {
   },
 
   om: {
+    skipToMain: 'Gara qabiyyee ijootti darbi',
     topBar: {
       location: 'Holeta, Oromiyaa, Itoophiyaa (Daandii A4)',
       emergencyLabel: 'Tajaajila Ariifachiisaa:',
@@ -292,6 +391,20 @@ export const translations = {
         wheelchair: 'Balbala Teessoo Wiilchaariin Itti Seenan',
         bureau: 'Dhaabbata Biiroo Fayyaa Naannoo Oromiyaa',
       },
+      missionVision: [
+        {
+          title: 'Ergama Keenya',
+          text: 'Jiraattota Holeta fi Lixa Shawaa hundaaf tajaajila yaala hospitaalaa jalqabaa nageenya qabu, kabaja qabuu fi gatii madaalawaa ta’e kennuu.',
+        },
+        {
+          title: 'Mul’ata Keenya',
+          text: 'Hawaasa fayyaa qabu kan haadholiin, daa’immanii fi maatiin mana isaaniitti dhihootti tajaajila fayyaa amansiisaa yeroo isaatti argatan.',
+        },
+        {
+          title: 'Naannoo Tajaajilaa fi Ergaa',
+          text: 'Dhukkubsattoota kallattiin dhufanii fi buufataalee fayyaa Magaalaa Holeta, Sadamoo fi Lixa Shawaa irraa ergaman simachuu.',
+        },
+      ],
     },
 
     departments: {
@@ -417,6 +530,89 @@ export const translations = {
       accessValue: 'Balbala teessoo wiilchaariin itti seenan',
       landmarkLabel: 'Akkamitti nu argattu',
       landmarkValue: "Daandii guddaa A4 Holeta keessa darbu irraa kallattiin ni ga'ama.",
+      copyCode: 'Koodii Plus Koppii Godhi',
+      copied: 'Koppii ta’eera',
+    },
+
+    emergencyGuide: {
+      label: 'Qajeelfama Ariifachiisaa',
+      heading: 'Yoom Kutaa Ariifachiisaa (24/7) Dhufuu Qabdu?',
+      intro:
+        'Yoo isin ykn maatiin keessan mallattoowwan akeekkachiisaa armaan gadii keessaa tokko qabaattan halkanis ta’e guyyaa kallattiin Kutaa Ariifachiisaa kottaa.',
+      arrivalNote:
+        'Dhukkubsattoonni ariifachiisaa waraqaa galmeessaa ykn kaffaltii dura ilaalamanii ni tasgabbeeffamu.',
+      groups: {
+        urgent: {
+          title: 'Ga’eessotaa fi Miidhaa Qaamaa',
+          items: [
+            'Balaa tiraafikaa, kufaatii, caba lafee ykn dhiiguu cimaa',
+            'Dhukkubbii laphee tasaa, hafuura baafachuu dadhabuu ykn of wallaaluu',
+            'Dhukkubbii garaa cimaa, ho’a qaamaa cimaa morma jabaa wajjin ykn dadhabbii tasaa',
+            'Summii, ciniinnaa bineensaa ykn gubaa cimaa',
+          ],
+        },
+        maternalChild: {
+          title: 'Haadholii fi Daa’imman Haaraa',
+          items: [
+            'Ciniinsuu da’umsaa, bishaan dhangala’uu ykn yeroo ulfaa dhiiguu',
+            'Yeroo ulfaa gara boodaa mataa dhukkubbii cimaa, ijaan sirriitti arguu dadhabuu ykn dhiita’uu',
+            'Daa’ima haaraa harma hodhuu dide, hafuura baafachuu dadhabe ykn hollatu',
+            'Daa’ima ji’a 3 gadiitiif ho’a qaamaa cimaa',
+          ],
+        },
+      },
+    },
+
+    faq: {
+      label: 'Gaaffilee Baratamoo',
+      heading: 'Gaaffilee Yeroo Baay’ee Gaafataman',
+      intro: 'Deebiiwwan qabatamaa dhukkubsattootaa fi maatii Hospitaala Holataa daawwataniif.',
+      items: [
+        {
+          q: 'Osoo hin dhufin dura waraqaa ergaa (referral) buufata fayyaa irraa nan barbaachisaa?',
+          a: 'Tajaajila ariifachiisaaf waraqaa ergaa hin barbaachisu—kallattiin Kutaa Ariifachiisaa kottaa. Yaala alaa idilee ykn tajaajila IFH (CBHI) tiif garuu waraqaa ergaa buufata fayyaa naannoo keessanii ni barbaachisa.',
+        },
+        {
+          q: 'Tajaajilli da’umsaa fi talaalliin ni uwwifamaa?',
+          a: 'Imaammata Ministeera Fayyaa Itoophiyaatiin hordoffiin ulfaa, da’umsi nageenya qabu, kunuunsi da’umsa boodaa fi talaalliin daa’immanii kaffaltii irraa bilisa. Qajeelfama dabalataaf galmeessaa ykn teessoo IFH gaafadhaa.',
+        },
+        {
+          q: 'Haati da’uuf dhuftu maal fiduu qabdi?',
+          a: 'Kaardii hordoffii ulfaa (ANC), waraqaa eenyummaa gandaa, kaardii IFH (yoo miseensa taatan), uffata qulqulluu fi uffata qorraa haadhaa fi daa’imaaf, akkasumas meeshaalee qulqullina dhuunfaa fidaa.',
+        },
+        {
+          q: 'Waraqaa beeksisa dhalootaa ykn ragaa yaalaa akkamitti argadha?',
+          a: 'Erga da’umsaa ykn yaalaa booda teessoo galmeessaa ykn kuusaa galmee yaalaatti gaafadhaa. Waraqaa eenyummaa gandaa fi kaardii kiliniikaa keessan qabadhaa.',
+        },
+      ],
+    },
+
+    patientRights: {
+      label: 'Chaartarii Dhukkubsataa',
+      heading: 'Mirga, Dirqama Dhukkubsataa fi Yaada Kennuu',
+      intro:
+        'Akka hospitaala mootummaatti, kunuunsa kabaja qabuuf qajeelfama Fooyya’iinsa Tajaajila Hospitaala Itoophiyaa ni hordofna.',
+      rightsTitle: 'Mirga Keessan Akka Dhukkubsataatti',
+      rights: [
+        'Loogii tokko malee kunuunsa kabaja qabu argachuu.',
+        'Haala fayyaa keessan, qorannoo fi yaala afaan isiniif galuun sirriitti ibsamuu.',
+        'Yeroo qorannoo qaamaa iccitiin keessan eegamuu fi galmeen yaalaa keessan dhoksaatti qabamuu.',
+        'Gochaa galmeessaa ykn kaffaltii dura yaala ariifachiisaan tasgabbeeffamuu.',
+      ],
+      respTitle: 'Dirqama Keessan',
+      responsibilities: [
+        'Seenaa fayyaa dhugaa fi qoricha amma fudhachaa jirtan ogeessa fayyaatti himuu.',
+        'Hojjettoota hospitaalaa, dhukkubsattoota biroo fi qabeenya hospitaalaa kabajuu.',
+        'Qorichaa fi gorsa kenname hordofuu, yeroo hordoffii deebitanis waraqaa eenyummaa / kaardii IFH fiduu.',
+      ],
+      feedbackTitle: 'Teessoo Galateeffannaa fi Komii',
+      feedbackText:
+        'Yoo yaada, komii kunuunsaa ykn yaada fooyya’iinsaa qabaattan, Waajjira Walqunnamtii Dhukkubsattootaa / Yaada Kennuu kutaa bulchiinsa ijoo jiru haasofsiisaa ykn bilbila keenya irratti bilbilaa.',
+    },
+
+    mobileBar: {
+      call: 'Bilbilaa 24/7',
+      directions: 'Qajeelfama',
     },
 
     footer: {
@@ -433,6 +629,7 @@ export const translations = {
   },
 
   am: {
+    skipToMain: 'ወደ ዋናው ይዘት ይለፉ',
     topBar: {
       location: 'ሆለታ፣ ኦሮሚያ፣ ኢትዮጵያ (A4 መንገድ)',
       emergencyLabel: 'የአደጋ ጊዜ:',
@@ -502,6 +699,20 @@ export const translations = {
         wheelchair: 'ለተሽከርካሪ ወንበር ምቹ መግቢያ',
         bureau: 'የኦሮሚያ ክልል ጤና ቢሮ ተቋም',
       },
+      missionVision: [
+        {
+          title: 'ተልዕኳችን',
+          text: 'ለሁሉም የሆለታና የምዕራብ ሸዋ ነዋሪዎች ደኅንነቱ የተጠበቀ፣ አክብሮት የተሞላበትና ተመጣጣኝ የመጀመሪያ ደረጃ ሆስፒታል ሕክምና መስጠት።',
+        },
+        {
+          title: 'ራዕያችን',
+          text: 'እናቶች፣ ሕፃናትና ቤተሰቦች ከቤታቸው አቅራቢያ አስተማማኝ የሕክምና አገልግሎት በወቅቱ የሚያገኙበት ጤናማ ማኅበረሰብ።',
+        },
+        {
+          title: 'የአገልግሎት ክልልና ሪፈራል',
+          text: 'ከሆለታ ከተማ፣ ሳዳሞና አጎራባች የምዕራብ ሸዋ ጤና ጣቢያዎች በቀጥታና በሪፈራል የሚመጡ ታካሚዎችን መቀበል።',
+        },
+      ],
     },
 
     departments: {
@@ -627,6 +838,89 @@ export const translations = {
       accessValue: 'ለተሽከርካሪ ወንበር ምቹ መግቢያ',
       landmarkLabel: 'እንዴት እንደሚያገኙን',
       landmarkValue: 'በሆለታ በሚያልፈው ዋና የA4 መንገድ ላይ በቀጥታ ይደረሳል።',
+      copyCode: 'ፕላስ ኮዱን ቅዳ',
+      copied: 'ተቀድቷል',
+    },
+
+    emergencyGuide: {
+      label: 'የአስቸኳይ ሕክምና መመሪያ',
+      heading: 'ወደ አስቸኳይ ክፍል (24/7) መምጣት ያለብዎት መቼ ነው?',
+      intro:
+        'እርስዎ ወይም የቤተሰብዎ አባል ከሚከተሉት የአደጋ ምልክቶች አንዱ ካለበት በማንኛውም ሰዓት—ቀንም ሆነ ሌሊት—በቀጥታ ወደ አስቸኳይ ክፍል ይምጡ።',
+      arrivalNote:
+        'የአደጋ ጊዜ ታካሚዎች ከምዝገባ ወረቀት ወይም ከክፍያ በፊት ቅድሚያ ተመርምረው ይረጋጋሉ።',
+      groups: {
+        urgent: {
+          title: 'አዋቂዎችና የአደጋ ጉዳት',
+          items: [
+            'የትራፊክ አደጋ፣ መውደቅ፣ የአጥንት ስብራት ወይም ከባድ ደም መፍሰስ',
+            'ድንገተኛ የደረት ሕመም፣ ከባድ የትንፋሽ እጥረት ወይም ራስን መሳት',
+            'ከባድ የሆድ ሕመም፣ የአንገት መገተር ጋር የተያያዘ ከፍተኛ ትኩሳት ወይም ድንገተኛ ድካም',
+            'መመረዝ፣ የእንስሳት ንክሻ ወይም ከባድ ቃጠሎ',
+          ],
+        },
+        maternalChild: {
+          title: 'እናቶችና አራስ ሕፃናት',
+          items: [
+            'ምጥ መጀመር፣ የእንሽርት ውኃ መፍሰስ ወይም በእርግዝና ወቅት ደም መፍሰስ',
+            'በእርግዝና መጨረሻ ላይ ከባድ የራስ ምታት፣ የእይታ ብዥታ ወይም እብጠት',
+            'ጡት መጥባት ያቆመ፣ መተንፈስ የተቸገረ ወይም የሚንቀጠቀጥ አራስ ሕፃን',
+            'ከ3 ወር በታች በሆነ ሕፃን ላይ ከፍተኛ ትኩሳት',
+          ],
+        },
+      },
+    },
+
+    faq: {
+      label: 'የተለመዱ ጥያቄዎች',
+      heading: 'በተደጋጋሚ የሚጠየቁ ጥያቄዎች',
+      intro: 'ሆለታ ሆስፒታልን ለሚጎበኙ ታካሚዎችና ቤተሰቦች ተግባራዊ መልሶች።',
+      items: [
+        {
+          q: 'ከመምጣቴ በፊት ከጤና ጣቢያ የሪፈራል ደብዳቤ ያስፈልገኛል?',
+          a: 'ለአደጋ ጊዜ ሕክምና ሪፈራል አያስፈልግም—በቀጥታ ወደ አስቸኳይ ክፍል ይምጡ። አስቸኳይ ላልሆነ የተመላላሽ ሕክምና ወይም በCBHI ለሚሸፈን አገልግሎት ግን ከአካባቢዎ ጤና ጣቢያ የሪፈራል ደብዳቤ በአብዛኛው ያስፈልጋል።',
+        },
+        {
+          q: 'የወሊድና የክትባት አገልግሎቶች ነፃ ናቸው?',
+          a: 'በኢትዮጵያ ጤና ሚኒስቴር ፖሊሲ መሠረት የቅድመ ወሊድ ክትትል፣ ደኅንነቱ የተጠበቀ ወሊድ፣ የድኅረ ወሊድ እንክብካቤና የሕፃናት ክትባት ከክፍያ ነፃ ናቸው። ዝርዝር መመሪያዎችን በምዝገባ ወይም በCBHI ጠረጴዛ ያረጋግጡ።',
+        },
+        {
+          q: 'ለወሊድ የምትመጣ ነፍሰ ጡር እናት ምን ይዛ መምጣት አለባት?',
+          a: 'የቅድመ ወሊድ ክትትል (ANC) ካርድ፣ የቀበሌ መታወቂያ፣ የCBHI ካርድ (አባል ከሆኑ)፣ ለእናትና ለሕፃኑ ንጹሕ ልብሶችና ብርድ ልብስ፣ እንዲሁም የግል ንጽሕና መጠበቂያዎችን ይዘው ይምጡ።',
+        },
+        {
+          q: 'የልደት ማሳወቂያ ወይም የሕክምና ማስረጃ እንዴት አገኛለሁ?',
+          a: 'ከወሊድ ወይም ከምርመራ በኋላ በምዝገባ ወይም በሕክምና መዝገብ ክፍል ይጠይቁ። የቀበሌ መታወቂያዎንና የክሊኒክ ወይም የመውጫ ካርድዎን ይዘው ይቅረቡ።',
+        },
+      ],
+    },
+
+    patientRights: {
+      label: 'የታካሚዎች ቻርተር',
+      heading: 'የታካሚ መብቶች፣ ግዴታዎችና አስተያየት መስጫ',
+      intro:
+        'እንደ የመንግሥት ሆስፒታል አክብሮት የተሞላበት እንክብካቤ ለመስጠት የኢትዮጵያ ሆስፒታል አገልግሎት ማሻሻያ መመሪያዎችን እንከተላለን።',
+      rightsTitle: 'እንደ ታካሚ ያለዎት መብቶች',
+      rights: [
+        'ያለ ምንም አድልዎ አክብሮትና ክብር የተሞላበት ሕክምና ማግኘት።',
+        'ስለ ጤና ሁኔታዎ፣ ምርመራዎና ሕክምናዎ በሚገባዎት ቋንቋ በግልጽ መረዳት።',
+        'በምርመራ ወቅት ግላዊነትዎ መጠበቅና የሕክምና መዝገብዎ በሚስጥር መያዝ።',
+        'ከምዝገባ ወይም ከክፍያ ሂደቶች በፊት የአደጋ ጊዜ ሕክምና ማግኘት።',
+      ],
+      respTitle: 'የእርስዎ ግዴታዎች',
+      responsibilities: [
+        'ትክክለኛ የጤና ታሪክዎንና አሁን የሚወስዱትን መድኃኒት ለሐኪምዎ መናገር።',
+        'የሆስፒታሉን ሠራተኞች፣ ሌሎች ታካሚዎችንና ንብረቱን ማክበር።',
+        'የታዘዙ መድኃኒቶችንና ምክሮችን መከተል፣ ለቀጠሮ ሲመለሱም መታወቂያ / CBHI ካርድ መያዝ።',
+      ],
+      feedbackTitle: 'የምስጋናና የቅሬታ መቀበያ ክፍል',
+      feedbackText:
+        'አስተያየት፣ ስለ ሕክምናዎ ቅሬታ ወይም የማሻሻያ ሐሳብ ካለዎት በዋናው የአስተዳደር ሕንፃ የሚገኘውን የሆስፒታል ግንኙነት / አስተያየት መቀበያ ባለሙያ ያነጋግሩ ወይም በስልክ ይደውሉ።',
+    },
+
+    mobileBar: {
+      call: 'ይደውሉ 24/7',
+      directions: 'አቅጣጫ',
     },
 
     footer: {

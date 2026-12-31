@@ -49,6 +49,17 @@ export default function AboutSection({ t }) {
           </ul>
         </div>
       </div>
+
+      <div className="mx-auto mt-12 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid gap-4 md:grid-cols-3">
+          {t.missionVision.map(({ title, text }) => (
+            <div key={title} className="rounded border border-line bg-surface p-5">
+              <h3 className="text-base font-bold text-navy">{title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-body">{text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   )
 }

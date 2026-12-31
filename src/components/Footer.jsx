@@ -14,7 +14,7 @@ const SERVICE_LINKS = [
 
 export default function Footer({ t, navLabels, brand, units, language, onLanguageChange }) {
   return (
-    <footer>
+    <footer className="pb-16 md:pb-0">
       {/* Accent strip */}
       <div className="on-navy bg-brand text-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-3 text-sm sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">

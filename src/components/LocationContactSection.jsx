@@ -1,9 +1,11 @@
-import { Accessibility, ExternalLink, MapPin, Navigation, Phone } from 'lucide-react'
+import { useState } from 'react'
+import { Accessibility, Check, Copy, ExternalLink, MapPin, Navigation, Phone } from 'lucide-react'
 import {
   EMERGENCY_DISPLAY,
   EMERGENCY_TEL,
   MAPS_DIRECTIONS_URL,
   MAPS_EMBED_URL,
+  PLUS_CODE,
 } from '../data/contact'
 import SectionHeading from './SectionHeading'
 
@@ -20,13 +22,25 @@ function Row({ Icon, label, children }) {
 }
 
 export default function LocationContactSection({ t }) {
+  const [copied, setCopied] = useState(false)
+
+  const copyPlusCode = async () => {
+    try {
+      await navigator.clipboard.writeText(PLUS_CODE)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      // Clipboard API can be blocked on non-HTTPS or restricted browsers; fail quietly.
+    }
+  }
+
   return (
-    <section id="contact" aria-labelledby="contact-title" className="bg-surface py-16 sm:py-20">
+    <section id="contact" aria-labelledby="contact-title" className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading id="contact-title" label={t.label} title={t.heading} />
 
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-4 print:hidden">
             <div className="overflow-hidden rounded border border-line bg-surface">
               {/* Lazy-loaded so the map never blocks the first paint. */}
               <iframe
@@ -50,12 +64,29 @@ export default function LocationContactSection({ t }) {
             </a>
           </div>
 
-          <div className="rounded border border-line bg-white p-6">
+          <div className="rounded border border-line bg-surface p-6">
             <h3 className="text-xl font-bold text-navy">{t.cardTitle}</h3>
             <dl className="mt-2">
               <Row Icon={MapPin} label={t.addressLabel}>
                 <span className="font-medium">{t.addressValue}</span>
                 <span className="block text-sm text-muted">{t.addressNote}</span>
+                <button
+                  type="button"
+                  onClick={copyPlusCode}
+                  className="mt-2 inline-flex items-center gap-1.5 rounded border border-line bg-white px-2.5 py-1 text-xs font-semibold text-brand hover:border-brand print:hidden"
+                >
+                  {copied ? (
+                    <>
+                      <Check size={14} aria-hidden="true" />
+                      {t.copied}
+                    </>
+                  ) : (
+                    <>
+                      <Copy size={14} aria-hidden="true" />
+                      {t.copyCode}: {PLUS_CODE}
+                    </>
+                  )}
+                </button>
               </Row>
 
               <Row Icon={Phone} label={t.phoneLabel}>

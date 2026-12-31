@@ -43,7 +43,7 @@ export default function PatientsVisitorsSection({ t }) {
   }, [query, directory])
 
   return (
-    <section aria-labelledby="patients-title" className="bg-white py-16 sm:py-20">
+    <section aria-labelledby="patients-title" className="bg-surface py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading id="patients-title" label={t.label} title={t.heading} intro={t.intro} />
 
@@ -170,7 +170,7 @@ export default function PatientsVisitorsSection({ t }) {
         </div>
 
         {/* CBHI — [VERIFY WITH HOSPITAL] confirm referral and renewal rules with the CBHI desk. */}
-        <div className="mt-6 rounded border border-line border-l-4 border-l-teal bg-surface p-6">
+        <div className="mt-6 rounded border border-line border-l-4 border-l-teal bg-white p-6">
           <div className="flex items-start gap-3">
             <ShieldCheck size={26} aria-hidden="true" className="mt-0.5 shrink-0 text-teal-text" />
             <div>
